@@ -1,10 +1,13 @@
-import { useState } from "react"
+// import { NotFound } from "./pages/NotFound";
+import { AppRoutes } from "./Routes";
+import { AuthProvider } from "./shared/contexts/AuthContext";
 
 export function App() {
-  
+
   return (
-    <>
-      <p>Olá</p>
-    </>
+    <AuthProvider>
+      <AppRoutes></AppRoutes>
+    </AuthProvider>
   )
+
 }
